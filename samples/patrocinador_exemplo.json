@@ -1,0 +1,4 @@
+[
+  {"nome": "Gama Motores", "razao_social": "Gama Motores Ltda", "cnpj": "77888999000111", "segmento": "Automotivo", "cidade": "São Carlos", "estado": "SP"},
+  {"nome": "Delta Software", "razao_social": "Delta Software S.A.", "cnpj": "88999000000122", "segmento": "Tecnologia", "email": "contato@delta.example", "cidade": "Campinas", "estado": "SP"}
+]

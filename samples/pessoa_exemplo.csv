@@ -1,0 +1,6 @@
+cpf,nome,email,telefone,curso,data_entrada,data_saida
+66666666666,Felipe Andrade,felipe.andrade@example.com,16999990006,Engenharia Mecânica,2025-08-01,
+77777777777,Gabriela Nunes,gabriela.nunes@example.com,16999990007,Engenharia de Materiais,2025-08-01,
+88888888888,Henrique Costa,henrique.costa@example.com,16999990008,Engenharia Elétrica,2024-02-10,2026-06-30
+99999999999,Isabela Prado,isabela.prado@example.com,16999990009,Física,2026-02-15,
+10101010101,João Teixeira,joao.teixeira@example.com,,Ciência da Computação,2026-02-15,

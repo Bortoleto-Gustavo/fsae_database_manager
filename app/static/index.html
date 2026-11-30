@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSAE DB Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><strong>equipe_fsae</strong><span>Gerenciador PostgreSQL</span></div>
+  <div class="conn">
+    <label>Conexão
+      <select id="connSel" title="Cada conexão é uma sessão PostgreSQL separada. Use A e B para testar isolamento e locks.">
+        <option value="A">A</option><option value="B">B</option>
+      </select>
+    </label>
+    <span id="userPill" class="pill" title="current_user da conexão">—</span>
+    <span id="txPill" class="pill tx-idle" title="Estado da transação da conexão">sem transação</span>
+    <button id="resetConn" class="ghost" title="Fecha e reabre a conexão (desfaz transação aberta)">Reiniciar conexão</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="side" id="nav">
+    <button data-tab="schema" class="active"><b>Esquema</b><small>tabelas e relações</small></button>
+    <button data-tab="ddl"><b>DDL</b><small>CREATE · ALTER · DROP</small></button>
+    <button data-tab="dml"><b>DML</b><small>INSERT · UPDATE · DELETE</small></button>
+    <button data-tab="dql"><b>DQL</b><small>SELECT · consultas</small></button>
+    <button data-tab="dtl"><b>DTL</b><small>transações</small></button>
+    <button data-tab="dcl"><b>DCL</b><small>GRANT · REVOKE</small></button>
+    <button data-tab="bulk"><b>Carga em bulk</b><small>CSV · JSON · exportar</small></button>
+    <button data-tab="console"><b>Console SQL</b><small>qualquer comando</small></button>
+  </nav>
+
+  <main id="main">
+    <section id="tab-schema" class="tab active"></section>
+    <section id="tab-ddl" class="tab"></section>
+    <section id="tab-dml" class="tab"></section>
+    <section id="tab-dql" class="tab"></section>
+    <section id="tab-dtl" class="tab"></section>
+    <section id="tab-dcl" class="tab"></section>
+    <section id="tab-bulk" class="tab"></section>
+    <section id="tab-console" class="tab"></section>
+  </main>
+</div>
+
+<dialog id="rowDialog"><form method="dialog" id="rowForm"></form></dialog>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
